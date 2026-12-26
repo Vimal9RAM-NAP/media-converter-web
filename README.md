@@ -1,4 +1,6 @@
-# Deluxe Media Converter
+<div align="center">
+  <img src="assets/logo-banner.png" alt="Deluxe Media Converter" width="100%">
+</div>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -7,14 +9,17 @@
 ![Web Audio API](https://img.shields.io/badge/Web_Audio_API-22c55e?style=for-the-badge&logo=webaudioapi&logoColor=white)
 ![Status](https://img.shields.io/badge/Version-1.0.0-success?style=for-the-badge)
 
-A browser-based media conversion utility designed to handle audio, video and image files through a simple interface.
-Deluxe Media Converter provides file previews, format selection, conversion progress tracking and downloadable output, using built-in browser APIs without requiring a backend server.
+*A browser-based media conversion utility designed to handle audio, video and image files through a simple interface.*
+
+***Deluxe Media Converter*** *provides file previews, format selection, conversion progress tracking and downloadable output, using built-in browser APIs without requiring a backend server.*
 
 ## Overview
 
-Deluxe Media Converter is a frontend media utility that simplifies basic media processing directly in the browser.
-The application provides different processing modes for audio conversion, video-related operations and audio stream extraction. It also supports image format conversion through the HTML Canvas API.
-The interface focuses on a minimal dark design with green accents and a straightforward file-processing workflow.
+*Deluxe Media Converter is a frontend media utility that simplifies basic media processing directly in the browser.*
+
+*The application provides different processing modes for audio conversion, video-related operations and audio stream extraction. It also supports image format conversion through the HTML Canvas API.*
+
+*The interface focuses on a minimal dark design with green accents and a straightforward file-processing workflow.*
 
 ## Features
 
@@ -40,22 +45,22 @@ The interface focuses on a minimal dark design with green accents and a straight
 | Image Input | Browser-supported image formats |
 | Image Output Options | PNG, JPEG, WebP, SVG |
 
-**Note:** Format availability in the interface does not guarantee that every conversion is implemented. See the limitations section for details.
+**Note:** *Format availability in the interface does not guarantee that every conversion is implemented. See the limitations section for details.*
 
 ## Processing Modes
 
 ### 1. Audio Converter
 
-Allows users to select an audio file and choose a target audio format.
-The application uses the Web Audio API to decode audio data and generate WAV output.
+*Allows users to select an audio file and choose a target audio format.*
+*The application uses the Web Audio API to decode audio data and generate WAV output.*
 
 ### 2. Video / Clip Converter
 
-Provides a selection interface for video and image files, with target options including MP4, WebM, GIF and audio formats.
+*Provides a selection interface for video and image files, with target options including MP4, WebM, GIF and audio formats.*
 
 ### 3. Extract Audio Stream
 
-Provides an interface for selecting video files and choosing an audio output format.
+*Provides an interface for selecting video files and choosing an audio output format.*
 
 ## Tech Stack
 
@@ -111,9 +116,9 @@ cd deluxe-media-converter
 
 Open `index.html` directly in your browser.
 
-Alternatively, use the VS Code Live Server extension.
+*Alternatively, use the VS Code Live Server extension.*
 
-No backend server or database is required.
+*No backend server or database is required.*
 
 ## How to Use
 
